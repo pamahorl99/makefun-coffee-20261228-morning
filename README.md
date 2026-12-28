@@ -1,8 +1,8 @@
 # The Funniest One-Line Excuse Your Coffee Machine Gave for Being Slow on Monday
 
 [![make.fun bounty](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
-[![make.fun rank](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/rank.svg?repo=pamahorl99/makefun-coffee-20261228-morning)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
-[![make.fun reward](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/reward.svg?repo=pamahorl99/makefun-coffee-20261228-morning)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+[![make.fun rank](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/pamahorl99/makefun-coffee-20261228-morning/rank.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+[![make.fun reward](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/pamahorl99/makefun-coffee-20261228-morning/reward.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
 
 Entry for the make.fun bounty [The Funniest One-Line Excuse Your Coffee Machine Gave for Being Slow on Monday](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268).
 
